@@ -1,1 +1,0 @@
-# kult_media
